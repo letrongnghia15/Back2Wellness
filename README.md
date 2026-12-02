@@ -10,6 +10,9 @@ A static, mobile-first site for Back To Wellness Chiropractic in Lynnwood, WA. I
 | `services/chiropractic-adjustments.html` | **Service page template**: copy for Massage, Rehab, L&I, etc. |
 | `conditions/neck-pain.html` | **Condition page template**: copy for Back Pain, Whiplash, Headaches, Sciatica, Shoulder Pain |
 | `assets/site.css`, `assets/site.js` | Shared styles and script |
+| `assets/logo.png`, `favicon.ico`, `assets/favicon-32.png`, `assets/apple-touch-icon.png`, `assets/mark-512.png` | Clinic logo (transparent) and icons cut from it |
+| `assets/dr-jung.webp` / `.jpg` | Doctor photo (black bars trimmed) |
+| `assets/og-image.jpg` | 1200×630 social share image (logo + doctor photo) |
 | `sitemap.xml`, `robots.txt` | SEO files (add new pages to the sitemap) |
 
 Still to create from the templates: About, New Patients, FAQ and Contact pages, plus the remaining service and condition pages. For now, the nav links About, New Patients and Contact to sections on the homepage.
@@ -28,7 +31,6 @@ Search the project for `TODO` and `REPLACE`. Placeholders are HTML comments (`<!
 | `TODO: add languages` | Languages spoken (top bar) |
 | `TODO: add real photo` / `TODO: replace this block` | Real photos of the doctor and office (.webp, under ~200 KB, include `width`/`height` and `loading="lazy"` below the fold) |
 | Review slots | **Real** Google reviews only, word for word. Add `aggregateRating` schema only with real numbers (see comment in the JSON-LD). |
-| `assets/og-image.jpg` | 1200×630 social share image (not included yet) |
 
 ### Facts to confirm with the clinic
 These came from public provider directories (NPI registry and listings), not from the clinic:
@@ -47,3 +49,6 @@ These came from public provider directories (NPI registry and listings), not fro
 
 ## Deploy on GitHub Pages
 Settings → Pages → Source: *Deploy from a branch* → `main` / root. Then point the domain's DNS at GitHub Pages and add a `CNAME` file containing the domain.
+
+## Brand
+Colors are taken from the clinic logo: orange `#D9622F` → red `#C4412C`/`#B53B28` gradient, warm charcoal `#2B2523`, soft peach `#F8EEE7`. Legal name used for NAP everywhere: **Back To Wellness Chiropractic Clinic**.
