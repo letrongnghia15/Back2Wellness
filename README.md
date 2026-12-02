@@ -9,13 +9,13 @@ A static, mobile-first site for Back To Wellness Chiropractic in Lynnwood, WA. I
 | `auto-accident-pip.html` | Auto Accident / PIP page |
 | `services/chiropractic-adjustments.html` | **Service page template**: copy for Massage, Rehab, L&I, etc. |
 | `conditions/neck-pain.html` | **Condition page template**: copy for Back Pain, Whiplash, Headaches, Sciatica, Shoulder Pain |
-| `assets/site.css`, `assets/site.js`, `assets/hero-scene.svg` | Shared styles, script, hero illustration |
+| `assets/site.css`, `assets/site.js` | Shared styles and script |
 | `sitemap.xml`, `robots.txt` | SEO files (add new pages to the sitemap) |
 
 Still to create from the templates: About, New Patients, FAQ and Contact pages, plus the remaining service and condition pages. For now, the nav links About, New Patients and Contact to sections on the homepage.
 
 ## Before launch: find and replace
-Search the project for `REPLACE` and `VERIFY`. Every placeholder shows up on the page as a **yellow dashed tag**, so nothing slips through.
+Search the project for `TODO` and `REPLACE`. Placeholders are HTML comments (`<!-- TODO: ... -->`), so they're invisible to visitors and the site looks finished. Links that still need real URLs contain `REPLACE`.
 
 | Search for | Replace with |
 |---|---|
@@ -23,10 +23,10 @@ Search the project for `REPLACE` and `VERIFY`. Every placeholder shows up on the
 | `REPLACE-GOOGLE-BUSINESS-PROFILE-LINK` | Google Business Profile URL |
 | `REPLACE-GOOGLE-LEAVE-A-REVIEW-LINK` | Google "write a review" link |
 | `REPLACE-FORM-ID` | Formspree (or similar) form ID; until it's set, the form shows "not connected yet" instead of pretending to send |
-| `[REPLACE: hours]` | Office hours (also update `openingHoursSpecification` in the JSON-LD) |
+| `TODO: real hours` | Office hours (also update `openingHoursSpecification` in the JSON-LD) |
 | `"latitude": "REPLACE"` | Clinic geo coordinates in the JSON-LD |
-| `[REPLACE: languages…]` | Languages spoken (top bar) |
-| `[REPLACE: …photo…]` | Real photos of the doctor and office (.webp, under ~200 KB, include `width`/`height` and `loading="lazy"` below the fold) |
+| `TODO: add languages` | Languages spoken (top bar) |
+| `TODO: add real photo` / `TODO: replace this block` | Real photos of the doctor and office (.webp, under ~200 KB, include `width`/`height` and `loading="lazy"` below the fold) |
 | Review slots | **Real** Google reviews only, word for word. Add `aggregateRating` schema only with real numbers (see comment in the JSON-LD). |
 | `assets/og-image.jpg` | 1200×630 social share image (not included yet) |
 
